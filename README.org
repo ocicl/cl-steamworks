@@ -4,6 +4,6 @@ A bindings library for the Valve SteamWorks API.
 
 |---------+---------------------------------------------------|
 | source  | git:https://codeberg.org/shinmera/cl-steamworks.git |
-| commit  | ef00a64                                           |
+| commit  | fa7b251                                           |
 | systems | cl-steamworks                                     |
 |---------+---------------------------------------------------| 
